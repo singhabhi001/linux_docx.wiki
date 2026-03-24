@@ -46,3 +46,14 @@ code: select employee_id, first_name, last_name, job_id, salary from employees w
 
 <img width="808" height="622" alt="image" src="https://github.com/user-attachments/assets/5cc9e2ac-730c-4371-8917-965fa9c877a1" />
 
+# Display employees whose department_id is 10, 20, 30.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id in (10, 20, 30);
+
+<img width="894" height="367" alt="image" src="https://github.com/user-attachments/assets/d2f3ee8e-ecee-4228-a65b-2108bc67d9b7" />
+
+# Display employees whose department_id is not 50.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id!=50;
+
+<img width="808" height="632" alt="image" src="https://github.com/user-attachments/assets/a7d6fead-c063-4ff5-9e6b-f09ed512ad75" />
