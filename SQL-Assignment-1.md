@@ -75,3 +75,50 @@ code: select employee_id, first_name, last_name, job_id, salary, department_id f
 code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where last_name like '%n';
 
 <img width="807" height="519" alt="image" src="https://github.com/user-attachments/assets/31f15337-bccf-4e6c-bed4-b0390ffe0da5" />
+
+# Display employees whose first_name contains the letter ‘e’.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where first_name like '%e%';
+
+<img width="900" height="614" alt="image" src="https://github.com/user-attachments/assets/2a5ca494-1a43-4303-ab4e-fc6edd76b2c2" />
+<img width="905" height="481" alt="image" src="https://github.com/user-attachments/assets/f4cfd2f4-7476-4ffb-9219-008a74dfdfb1" />
+
+# Display employees whose manager_id is null.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id, manger_id from employees where manager_id is null;
+
+<img width="899" height="124" alt="image" src="https://github.com/user-attachments/assets/4755d0ab-5074-4d15-b440-06fadc5da423" />
+
+# Display employees whose commission_pct is not null.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id, manger_id, comission_pct from employees commission_pct is not null;
+
+<img width="896" height="598" alt="image" src="https://github.com/user-attachments/assets/688a26dc-9cc7-494d-a2b6-6fd8b538fefe" />
+<img width="897" height="416" alt="image" src="https://github.com/user-attachments/assets/beee9a1b-09aa-4cce-9c20-64353583509f" />
+
+# Display employees who have job_id = 'SA_MAN' and salary greater then 10000.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where job_id like 'SA_MAN';
+
+<img width="902" height="200" alt="image" src="https://github.com/user-attachments/assets/ba5065b4-37e1-4b3e-a750-8e1ca27ac0dc" />
+
+# Display employees who have department_id is 60 or job_id is 'IT_PROG'.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id=60 or job_id like 'IT_PROG';
+
+<img width="897" height="206" alt="image" src="https://github.com/user-attachments/assets/cf94b174-621e-42ce-946f-16e8ab01399b" />
+
+# Display employees whose department_id is between 40 and 100.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id between 40 and 100.
+
+<img width="908" height="613" alt="image" src="https://github.com/user-attachments/assets/e599d5f3-4b54-40ab-aa59-72e2d41517e2" />
+<img width="896" height="488" alt="image" src="https://github.com/user-attachments/assets/2d66dbff-d692-49c6-a3de-10ef621536af" />
+
+# Display employees who do not have any commission_pct assigned.
+
+code: select employee_id, first_name, last_name, job_id, salary, department_id, comission_pct from employees where commission_pct is null.
+
+<img width="899" height="621" alt="image" src="https://github.com/user-attachments/assets/4e9c16f3-f2fc-4d8b-a8ea-ae1e57e49d8a" />
+<img width="899" height="289" alt="image" src="https://github.com/user-attachments/assets/0d4789c9-468d-4c0c-92dd-3909f7107db8" />
+
