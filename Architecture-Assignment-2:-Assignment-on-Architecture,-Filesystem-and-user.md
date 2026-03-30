@@ -35,3 +35,18 @@ SQL>
 Step 3: Next check the datafile size has been resized to 50mb.
 
 code: select file_id, file_name, tablespace_name, bytes/1024/1024 "Size in MB", online_status from dba_data_files;
+
+# 6. How to offline datafile
+
+Ans: You offline a datafile by offlining the tablespace it is in.
+
+code: alter tablespace Abhishek offline;
+
+SQL> alter tablespace Abhishek offline;
+
+Tablespace altered.
+
+# 7. How to change processes parameter value
+
+<img width="921" height="528" alt="image" src="https://github.com/user-attachments/assets/acef9e1a-2ba8-49e3-aaaa-1008b8876092" />
+<img width="862" height="280" alt="image" src="https://github.com/user-attachments/assets/88bc9817-91fa-44e5-8806-7c94bed1c032" />
