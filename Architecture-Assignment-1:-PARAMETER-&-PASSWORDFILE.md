@@ -19,3 +19,16 @@
 <img width="994" height="591" alt="image" src="https://github.com/user-attachments/assets/e06bc04a-d915-4182-8f51-e8a0011f45a7" />
 <img width="1055" height="564" alt="image" src="https://github.com/user-attachments/assets/9902d468-f1fd-454b-a1fb-a3481dc7067a" />
 <img width="938" height="628" alt="image" src="https://github.com/user-attachments/assets/088d8886-d583-4216-8045-5680bad14930" />
+
+# Q. How to check which parameter files required DB bounce for the changes to get reflected?
+
+<img width="905" height="610" alt="image" src="https://github.com/user-attachments/assets/32d08fc4-6b7a-4c58-8b0e-426f455b6589" />
+<img width="710" height="324" alt="image" src="https://github.com/user-attachments/assets/6999913a-ac3b-47e3-a28c-5b7b2235cc6c" />
+
+# Q. How to check which parameter files which can be change dynamically ?
+
+<img width="845" height="627" alt="image" src="https://github.com/user-attachments/assets/e145d22d-5de1-43a4-bcd7-470709dacb15" />
+
+# Q. How to check which parameter files cannot be changed?
+
+<img width="904" height="606" alt="image" src="https://github.com/user-attachments/assets/3270f540-8567-4727-a590-cc2f3f799d84" />
