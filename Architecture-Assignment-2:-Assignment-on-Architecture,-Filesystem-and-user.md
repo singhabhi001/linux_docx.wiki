@@ -80,3 +80,11 @@ Tablespace altered.
 # 14. How to drop tablespace
 
 <img width="712" height="155" alt="image" src="https://github.com/user-attachments/assets/6340dbf3-35dc-4401-9449-37a95ca86013" />
+
+# 15. How to drop datafile
+
+code: ALTER DATABASE DATAFILE '/u01/app/oracle/oradata/PROD/Abhishek01.dbf' OFFLINE DROP;
+
+or
+
+alter tablespace abhishek drop datafile '/u01/app/oracle/oradata/PROD/Abhishek01.dbf';
