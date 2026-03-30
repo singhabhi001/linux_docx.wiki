@@ -54,3 +54,13 @@ Tablespace altered.
 # 8. How to check archive location
 
 <img width="861" height="385" alt="image" src="https://github.com/user-attachments/assets/a335fff5-3a94-40fe-9a9b-f46fbcafd96d" />
+
+# 9. How to check datafile location
+
+<img width="862" height="457" alt="image" src="https://github.com/user-attachments/assets/eee5b6cb-b329-4f1e-887e-42580d8f7fec" />
+<img width="820" height="519" alt="image" src="https://github.com/user-attachments/assets/339a0c86-2303-4e87-97fd-f8cf67f2207b" />
+<img width="659" height="247" alt="image" src="https://github.com/user-attachments/assets/32e0dc00-d4d5-431d-8061-2f934638323d" />
+
+# 10. How to check controlfile location
+
+<img width="879" height="247" alt="image" src="https://github.com/user-attachments/assets/c68f977e-b88e-499f-b3cc-b8e4df6a6e91" />
