@@ -64,3 +64,19 @@ Tablespace altered.
 # 10. How to check controlfile location
 
 <img width="879" height="247" alt="image" src="https://github.com/user-attachments/assets/c68f977e-b88e-499f-b3cc-b8e4df6a6e91" />
+
+# 11. How to check password file location
+
+<img width="955" height="438" alt="image" src="https://github.com/user-attachments/assets/e8873fbb-27fd-4036-add6-06a0365a5d55" />
+
+# 12. How to check alert log file location
+
+<img width="709" height="117" alt="image" src="https://github.com/user-attachments/assets/a23bd2f2-776e-4b95-89b3-fb80293ab74c" />
+
+# 13. How to check redolog file location
+
+<img width="924" height="484" alt="image" src="https://github.com/user-attachments/assets/b8493a3f-14a7-4de1-bc60-7b9cb7f35782" />
+
+# 14. How to drop tablespace
+
+<img width="712" height="155" alt="image" src="https://github.com/user-attachments/assets/6340dbf3-35dc-4401-9449-37a95ca86013" />
