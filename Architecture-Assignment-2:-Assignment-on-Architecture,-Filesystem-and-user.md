@@ -109,3 +109,15 @@ alter tablespace abhishek drop datafile '/u01/app/oracle/oradata/PROD/Abhishek01
 # 20. How to create temporary tablepsace
 
 <img width="1060" height="299" alt="image" src="https://github.com/user-attachments/assets/d7a3387b-7e8d-48ef-9efc-80cbc8e2c9eb" />
+
+# 21. How to create undo tablespace
+
+<img width="1025" height="520" alt="image" src="https://github.com/user-attachments/assets/147bb276-6b15-4b4f-98b1-d47b2b23604a" />
+
+# 22. How to start database nomount
+
+<img width="668" height="237" alt="image" src="https://github.com/user-attachments/assets/9eb8265c-3471-4a05-9fa1-a04659851a50" />
+
+# 23. How to start database mount
+
+<img width="592" height="242" alt="image" src="https://github.com/user-attachments/assets/d5df0f54-2940-4af2-9e1f-84deba7af2b4" />
