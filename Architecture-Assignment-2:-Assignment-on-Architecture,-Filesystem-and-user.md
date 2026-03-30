@@ -97,3 +97,15 @@ alter tablespace abhishek drop datafile '/u01/app/oracle/oradata/PROD/Abhishek01
 
 <img width="906" height="417" alt="image" src="https://github.com/user-attachments/assets/1f6c8348-de79-486d-9d5b-23b35fd83fea" />
 <img width="879" height="272" alt="image" src="https://github.com/user-attachments/assets/e4a52262-1c08-425a-818b-1a7acde2fbc5" />
+
+# 18. How to check maxsize of the datafile
+
+<img width="986" height="372" alt="image" src="https://github.com/user-attachments/assets/b2420f43-2ccf-4749-b599-38a5f920bd59" />
+
+# 19. How to create bigfile Tablespace
+
+<img width="1022" height="464" alt="image" src="https://github.com/user-attachments/assets/737438d2-5940-4592-a74e-9b3ad3174dd4" />
+
+# 20. How to create temporary tablepsace
+
+<img width="1060" height="299" alt="image" src="https://github.com/user-attachments/assets/d7a3387b-7e8d-48ef-9efc-80cbc8e2c9eb" />
