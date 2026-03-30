@@ -8,3 +8,14 @@
 
 <img width="906" height="608" alt="image" src="https://github.com/user-attachments/assets/20337b8e-537b-43b5-93a3-82e3ecc04464" />
 <img width="982" height="587" alt="image" src="https://github.com/user-attachments/assets/ccc90a90-f679-4b92-91e9-0df36bf905ea" />
+
+# Q. How to check all parameters associated with database?
+
+<img width="928" height="488" alt="image" src="https://github.com/user-attachments/assets/13e7ab27-60e2-4e58-9e53-6baa0711ff1a" />
+
+# Q. How to change specific parameters with Scope-both/spfile/memory?
+
+<img width="952" height="508" alt="image" src="https://github.com/user-attachments/assets/edf8658d-711c-4554-a4d3-9c7085efcc0d" />
+<img width="994" height="591" alt="image" src="https://github.com/user-attachments/assets/e06bc04a-d915-4182-8f51-e8a0011f45a7" />
+<img width="1055" height="564" alt="image" src="https://github.com/user-attachments/assets/9902d468-f1fd-454b-a1fb-a3481dc7067a" />
+<img width="938" height="628" alt="image" src="https://github.com/user-attachments/assets/088d8886-d583-4216-8045-5680bad14930" />
