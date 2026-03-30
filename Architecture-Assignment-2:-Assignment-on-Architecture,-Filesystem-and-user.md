@@ -239,3 +239,23 @@ code: @/home/oracle/privs.sql
 
 <img width="923" height="613" alt="image" src="https://github.com/user-attachments/assets/1fc270aa-2db6-4819-941d-2041844310f1" />
 <img width="897" height="531" alt="image" src="https://github.com/user-attachments/assets/369a254a-8381-45e9-bb52-b97bc95d80a0" />
+
+# 44. create a role rolename like Role_1
+
+<img width="516" height="174" alt="image" src="https://github.com/user-attachments/assets/b296c18b-ac41-45c6-afe0-f321d8cf9b95" />
+
+# 45. How to give system privileges to role_1
+
+<img width="666" height="196" alt="image" src="https://github.com/user-attachments/assets/e46c4872-7940-4fb3-b862-fda499a00812" />
+
+# 46. How to give object privileges to role_1
+
+<img width="606" height="179" alt="image" src="https://github.com/user-attachments/assets/1afa7180-cc33-4620-a1f8-6d7ffdb1c17e" />
+
+# 47. How to give role_1 privileges to new role
+
+<img width="701" height="294" alt="image" src="https://github.com/user-attachments/assets/1f3e1814-a2e1-4ca1-be6a-d4d81949ac3b" />
+
+# 48. How to drop role
+
+<img width="732" height="190" alt="image" src="https://github.com/user-attachments/assets/70536d85-2186-403a-a74d-90857ff89e31" />
