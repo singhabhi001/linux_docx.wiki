@@ -121,3 +121,44 @@ alter tablespace abhishek drop datafile '/u01/app/oracle/oradata/PROD/Abhishek01
 # 23. How to start database mount
 
 <img width="592" height="242" alt="image" src="https://github.com/user-attachments/assets/d5df0f54-2940-4af2-9e1f-84deba7af2b4" />
+
+# 24. How to switch logfile
+
+<img width="856" height="495" alt="image" src="https://github.com/user-attachments/assets/97347cc2-ff9d-4bdd-ac3b-8b2eb51d4782" />
+
+# 25. Create tablespace myprod and datafile myprod01.dbf
+
+<img width="1040" height="564" alt="image" src="https://github.com/user-attachments/assets/7ac48b84-8050-4c71-8734-2fd9f3723d99" />
+
+# 26. Create user SHA?
+
+<img width="695" height="177" alt="image" src="https://github.com/user-attachments/assets/0a7405e8-85ce-4628-b9a9-927b27a4a45c" />
+
+# 27. Give quota 2GB to user SHA
+
+<img width="622" height="149" alt="image" src="https://github.com/user-attachments/assets/951e6516-cabc-47ca-b5dc-607867d80ade" />
+
+# 28. Increase the quota size 2GB to 5GB
+
+<img width="660" height="157" alt="image" src="https://github.com/user-attachments/assets/307578f3-52f2-4a50-a202-b8ddc6659ba1" />
+
+# 29. Give system permission to user SHA
+
+<img width="555" height="147" alt="image" src="https://github.com/user-attachments/assets/2d2e4faa-4af1-40e2-ab97-14f8100642b6" />
+
+# 30. Drop the user SHA
+
+<img width="720" height="171" alt="image" src="https://github.com/user-attachments/assets/f9db8686-3877-485d-be3e-677163b12001" />
+
+# 31. Create another user with your first name and Set myprod as default tablespace
+
+code: create user Abhishek identified by oracle default tablespace myprod;
+
+SQL> create user Abhishek identified by oracle default tablespace myprod;
+
+User created.
+
+SQL>
+
+
+
