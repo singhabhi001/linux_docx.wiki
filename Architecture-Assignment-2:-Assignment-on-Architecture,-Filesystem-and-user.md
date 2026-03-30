@@ -15,3 +15,23 @@
 
 <img width="869" height="550" alt="image" src="https://github.com/user-attachments/assets/89bdb93c-5bf4-43df-8ade-7b9abbef3b3f" />
 <img width="717" height="240" alt="image" src="https://github.com/user-attachments/assets/2f036147-870d-466b-9749-648dc84c4f81" />
+
+# 5. How to resize datafile
+
+Step 1: Create a datafile.
+
+code: create tablespace Abhishek datafile '/u01/app/oracle/oradata/PROD/Abhishek01.dbf' size 10M ;
+
+Step 2: Now resize the datafile.
+
+code: alter database datafile '/u01/app/oracle/oradata/PROD//Abhishek01.dbf' resize 50M;
+
+SQL> alter database datafile '/u01/app/oracle/oradata/PROD//Abhishek01.dbf' resize 50M;
+
+Database altered.
+
+SQL>
+
+Step 3: Next check the datafile size has been resized to 50mb.
+
+code: select file_id, file_name, tablespace_name, bytes/1024/1024 "Size in MB", online_status from dba_data_files;
