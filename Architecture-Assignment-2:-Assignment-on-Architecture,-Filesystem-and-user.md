@@ -88,3 +88,12 @@ code: ALTER DATABASE DATAFILE '/u01/app/oracle/oradata/PROD/Abhishek01.dbf' OFFL
 or
 
 alter tablespace abhishek drop datafile '/u01/app/oracle/oradata/PROD/Abhishek01.dbf';
+
+# 16. How to create pfile from spfile
+
+<img width="846" height="201" alt="image" src="https://github.com/user-attachments/assets/33fb57b2-0b20-4976-911f-3c964ab43046" />
+
+# 17. How to create spfile from pfile
+
+<img width="906" height="417" alt="image" src="https://github.com/user-attachments/assets/1f6c8348-de79-486d-9d5b-23b35fd83fea" />
+<img width="879" height="272" alt="image" src="https://github.com/user-attachments/assets/e4a52262-1c08-425a-818b-1a7acde2fbc5" />
