@@ -50,3 +50,7 @@ Tablespace altered.
 
 <img width="921" height="528" alt="image" src="https://github.com/user-attachments/assets/acef9e1a-2ba8-49e3-aaaa-1008b8876092" />
 <img width="862" height="280" alt="image" src="https://github.com/user-attachments/assets/88bc9817-91fa-44e5-8806-7c94bed1c032" />
+
+# 8. How to check archive location
+
+<img width="861" height="385" alt="image" src="https://github.com/user-attachments/assets/a335fff5-3a94-40fe-9a9b-f46fbcafd96d" />
