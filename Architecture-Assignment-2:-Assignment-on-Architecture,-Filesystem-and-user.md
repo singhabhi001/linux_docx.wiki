@@ -216,3 +216,26 @@ Grant succeeded.
 
 <img width="688" height="179" alt="image" src="https://github.com/user-attachments/assets/be061177-6f55-46d5-abcd-110f6aa666b8" />
 
+# 43. Write a script to grant all privileges of hr user to your name user
+
+<img width="956" height="282" alt="image" src="https://github.com/user-attachments/assets/92aaf52e-f642-4bc2-ba8b-528ae051c648" />
+<img width="1034" height="585" alt="image" src="https://github.com/user-attachments/assets/8b876490-b1d7-4b41-b756-abe9e4e7e8e4" />
+<img width="1064" height="382" alt="image" src="https://github.com/user-attachments/assets/c125305b-4c28-4fb0-bc44-1302bb66387b" />
+<img width="1146" height="561" alt="image" src="https://github.com/user-attachments/assets/65b93a71-6969-4b61-a63e-023076cad09a" />
+<img width="1073" height="459" alt="image" src="https://github.com/user-attachments/assets/fedc4e15-c7e4-47c7-8a5d-cab2d72d1589" />
+<img width="1013" height="311" alt="image" src="https://github.com/user-attachments/assets/ae1b7d4f-3f52-49c4-8a68-477a087526c5" />
+<img width="899" height="610" alt="image" src="https://github.com/user-attachments/assets/7cf08222-ba58-42fd-9d20-278b107adaf3" />
+<img width="894" height="260" alt="image" src="https://github.com/user-attachments/assets/4245d0c2-c05a-4ef9-8ad6-abe30ab2fbf2" />
+<img width="976" height="624" alt="image" src="https://github.com/user-attachments/assets/c89d1f6a-438d-45a4-8341-ddda53a3890d" />
+<img width="895" height="252" alt="image" src="https://github.com/user-attachments/assets/6955e0ff-c3a4-4e31-b0dc-e7a1db6fc201" />
+
+<img width="1069" height="491" alt="image" src="https://github.com/user-attachments/assets/04d7fe7d-47ef-46a7-81bb-1b447a8e8d82" />
+
+# Step 3: Now we execute the file called privs.sql
+
+code: set feedback on
+
+code: @/home/oracle/privs.sql
+
+<img width="923" height="613" alt="image" src="https://github.com/user-attachments/assets/1fc270aa-2db6-4819-941d-2041844310f1" />
+<img width="897" height="531" alt="image" src="https://github.com/user-attachments/assets/369a254a-8381-45e9-bb52-b97bc95d80a0" />
