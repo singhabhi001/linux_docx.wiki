@@ -160,5 +160,59 @@ User created.
 
 SQL>
 
+# 32. Give system privileges permission to user
 
+code: grant create session, create table to Abhishek;
+
+SQL> grant create session, create table to Abhishek;
+
+Grant succeeded.
+
+SQL>
+
+# 33. Give select, Insert privileges of Employees table to your name user
+
+code: grant select, insert on employees to Abhishek;
+
+SQL> grant select, insert on employees to Abhishek;
+
+Grant succeeded.
+
+# 34. Change the password of your name user
+
+<img width="526" height="132" alt="image" src="https://github.com/user-attachments/assets/19d0407f-c0e7-467b-b90d-203bb2ee4101" />
+
+# 35. How to unlock user
+
+<img width="475" height="155" alt="image" src="https://github.com/user-attachments/assets/cfcdb29f-61d7-421d-a78d-d98d8ccd35bf" />
+
+# 36. How to check user login time
+
+<img width="1032" height="596" alt="image" src="https://github.com/user-attachments/assets/bbf7e1a9-56ec-4865-8980-416db65fc45a" />
+<img width="778" height="513" alt="image" src="https://github.com/user-attachments/assets/ca224078-aab6-49c4-876c-773318877ed9" />
+<img width="850" height="258" alt="image" src="https://github.com/user-attachments/assets/53f6c7d5-5180-411a-8e9f-8b2244cdf1df" />
+
+# 37. how to check user last login time
+
+<img width="921" height="325" alt="image" src="https://github.com/user-attachments/assets/d3176710-db81-4e75-a510-10d80cce85ec" />
+
+# 38. How to check users object privileges
+
+<img width="945" height="432" alt="image" src="https://github.com/user-attachments/assets/90b3b2cb-b95a-4b70-89db-40537072ddb9" />
+
+# 39. How to check users system privileges
+
+<img width="852" height="220" alt="image" src="https://github.com/user-attachments/assets/587021ee-a28c-4f51-9fbb-c81b1582ef1b" />
+
+# 40. How to check active and inactive session
+
+<img width="669" height="333" alt="image" src="https://github.com/user-attachments/assets/8b6c5cef-0193-4564-af44-d0fadfe332f5" />
+
+# 41. How to check how many users in database
+
+<img width="668" height="211" alt="image" src="https://github.com/user-attachments/assets/1023f955-180d-4696-8933-9a13c6b4625b" />
+
+# 42. Create a synonym for hr.employees table
+
+<img width="688" height="179" alt="image" src="https://github.com/user-attachments/assets/be061177-6f55-46d5-abcd-110f6aa666b8" />
 
